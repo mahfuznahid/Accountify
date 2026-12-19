@@ -391,7 +391,7 @@ function AppShell({ data, addUser, addRecord }) {
       <aside className={`sidebar ${sidebarOpen ? "open" : ""}`}>
         <div className="brand">
           <div className="brand-mark">
-            <img src="/Reversed (1).png" alt="Accountify" />
+            <img src="../Reversed (1).png" alt="Accountify" />
           </div>
           <div>
             <strong>Accountify</strong>
