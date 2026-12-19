@@ -391,7 +391,7 @@ function AppShell({ data, addUser, addRecord }) {
       <aside className={`sidebar ${sidebarOpen ? "open" : ""}`}>
         <div className="brand">
           <div className="brand-mark">
-            <img src="../Reversed (1).png" alt="Accountify" />
+            <img src="/accountify-logo.png" alt="Accountify" />
           </div>
           <div>
             <strong>Accountify</strong>
@@ -2470,7 +2470,7 @@ function AuthenticationPage({ auth }) {
       <section className="authentication-card panel">
         <div className="authentication-brand">
           <div className="brand-mark">
-            <img src="/Reversed (1).png" alt="Accountify" />
+            <img src="/accountify-logo.png" alt="Accountify" />
           </div>
           <div>
             <strong>Accountify</strong>
